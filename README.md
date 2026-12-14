@@ -1,7 +1,6 @@
 # ASCC — Adaptive Current-Conserving Decision Tree
 
-Reference implementation for the paper *面向高维小样本分类的自适应电流守恒决策树*
-(Adaptive Current-Conserving Decision Tree for High-Dimensional Small-Sample Classification).
+Reference implementation for the paper *Adaptive Current-Conserving Decision Tree for High-Dimensional Small-Sample Classification*.
 
 ASCC is a single decision tree for high-dimensional, small-sample classification. It updates
 inherited feature weights (conductance) by local entropy gain, distributes each sample's
